@@ -1,0 +1,18 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @post %>
+
+
+<div class="card border-primary">
+  <img class="card-img-top" src="holder.js/100px180/" alt="">
+  <div class="card-body">
+  </div>
+</div>
+
+
+<div>
+  <%= link_to "Edit this post", edit_post_path(@post) if current_user.present? %> |
+  <%= link_to "Back to posts", posts_path %>
+  <%= button_to "Destroy this post", @post, method: :delete, if: current_user.present? %>
+</div>
+
