@@ -1,0 +1,15 @@
+<%= form_with model: [post, Comment.new] do |form| %>
+  <div class="field">
+    <%= form.label :content %>
+    <%= form.text_area :content %>
+
+     <small class=text-muted>Write your comment here...</small  >
+     
+       
+     
+  </div>
+
+  <div class="actions">
+    <%= form.submit "Add Comment" %>
+  </div>
+<% end %>

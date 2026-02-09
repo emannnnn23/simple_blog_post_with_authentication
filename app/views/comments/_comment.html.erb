@@ -1,0 +1,10 @@
+<p>
+ <strong><%= comment.content %></strong><br>
+ <small>Commented on <%= comment.created_at.strftime("%B %d, %Y at %I:%M %p") %></small>
+
+ 
+ <%= button_to "Delete", 
+        post_comment_path(@post, comment),
+        method: :delete,
+        data: { confirm: "Are you sure?" }%>
+</p>

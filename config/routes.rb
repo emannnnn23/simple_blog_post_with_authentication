@@ -4,8 +4,9 @@ Rails.application.routes.draw do
     registrations: 'users/registrations',
     passwords: 'users/passwords'
   }
-  resources :posts
-
+  resources :posts do 
+    resources :comments, only: [:create, :destroy]
+  end
   # Root for logged-in users
   
 
