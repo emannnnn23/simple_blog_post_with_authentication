@@ -1,24 +1,15 @@
-# README
+# Bloggers App
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+A simple Ruby on Rails blog application with authentication and comments.
 
-Things you may want to cover:
+## Features
+- User authentication (signup/login/logout)
+- Create, edit, delete posts
+- Commenting system
+- Basic testing included
 
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+## Setup
+```bash
+bundle install
+rails db:create db:migrate
+rails server
